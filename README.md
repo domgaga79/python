@@ -1,0 +1,2 @@
+# python
+modelo scrapping
